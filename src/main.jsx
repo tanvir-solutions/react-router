@@ -9,17 +9,22 @@ import Home from "./componants/Home/Home";
 import Mobile from "./componants/MObisels/Mobile";
 import Laptop from "./componants/Laptop/Laptop";
 
-const router = createBrowserRouter([
+const router = createBrowserRouter(
+  [
+    {
+      path: "/",
+      Component: Root,
+      children: [
+        { index: true, Component: Home },
+        { path: "mobiles", Component: Mobile },
+        { path: "laptop", Component: Laptop },
+      ],
+    },
+  ],
   {
-    path: "/",
-    Component: Root,
-    children: [
-      {index: true , Component: Home},
-      {path: 'mobiles' , Component: Mobile},
-      {path:'laptop',Component: Laptop},
-    ]
+    basename: import.meta.env.BASE_URL,
   },
-]);
+);
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
