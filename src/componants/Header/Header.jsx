@@ -1,15 +1,15 @@
-import { Link } from "react-router";
+import {  NavLink } from "react-router";
 import './header.css'
 const Header = () => {
   return (
     <div>
       <h1>This is header</h1>
       <nav className="flex gap-10">
-        <Link className="m-10" to="/">home</Link>
+        <NavLink className="m-10" to="/">home</NavLink>
    
-        <Link to="/mobiles">mobiles</Link>
+        <NavLink to="/mobiles">mobiles</NavLink>
  
-        <Link to="/laptop">laptop</Link>
+        <NavLink to="/laptop">laptop</NavLink>
       </nav>
     </div>
   );

@@ -1,12 +1,18 @@
 import { Outlet } from "react-router";
 import Header from "../Header/Header";
-
+import Footer from "../Footer/Footer";
+import Sidebar from "../Sidebar/Sidebar";
+import './root.css'
 
 const Root = () => {
     return (
         <div>
             <Header></Header>
-            <Outlet></Outlet>
+            <div  className="root-main">
+              <Sidebar></Sidebar> 
+              <Outlet></Outlet>
+            </div>
+            <Footer></Footer>
         </div>
     );
 };

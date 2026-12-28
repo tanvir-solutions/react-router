@@ -3,7 +3,7 @@
 const Laptop = () => {
     return (
         <div>
-            laptopoagjgkjkjgfkajfgkjkgj
+           <h1>This is laptop</h1>
         </div>
     );
 };
