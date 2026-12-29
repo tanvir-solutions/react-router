@@ -47,7 +47,7 @@ const router = createBrowserRouter(
         {
           path: "users/:userId",
           loader: ({ params }) => {
-            console.log(params.userId);
+          
             return fetch(
               `https://jsonplaceholder.typicode.com/users/${params.userId}`,
             );
