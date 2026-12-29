@@ -10,6 +10,13 @@ const Header = () => {
         <NavLink to="/mobiles">mobiles</NavLink>
  
         <NavLink to="/laptop">laptop</NavLink>
+        
+        <NavLink to="/users">users</NavLink>
+
+
+        <NavLink to="/users22">users22</NavLink>
+        <NavLink to="/posts">posts</NavLink>
+
       </nav>
     </div>
   );
