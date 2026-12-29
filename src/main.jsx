@@ -62,13 +62,23 @@ const router = createBrowserRouter(
           path: 'posts/:postId',
           loader:({params})=> fetch(`https://jsonplaceholder.typicode.com/posts/${params.postId}`),
           Component:Postdetiles
-        }
+        },
+
       ],
     },
+    {
+      path: "*",
+      element: <h3>Not found : 404 Status </h3>,
+    } 
   ],
-  {
+
+ {
     basename: import.meta.env.BASE_URL,
   },
+  
+
+
+
 );
 
 createRoot(document.getElementById("root")).render(
